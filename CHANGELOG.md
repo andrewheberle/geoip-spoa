@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.5](https://github.com/andrewheberle/geoip-spoa/compare/v0.5.4...v0.5.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 599c3cd ([#58](https://github.com/andrewheberle/geoip-spoa/issues/58)) ([ef76ec9](https://github.com/andrewheberle/geoip-spoa/commit/ef76ec995801edbab2b3060e507ae9d630325790))
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 8658e9e ([#54](https://github.com/andrewheberle/geoip-spoa/issues/54)) ([5a027d4](https://github.com/andrewheberle/geoip-spoa/commit/5a027d46c1e60c517d5c784f16531de9033ae5b7))
+* **deps:** update module github.com/negasus/haproxy-spoe-go to v1.0.9 ([#57](https://github.com/andrewheberle/geoip-spoa/issues/57)) ([3287161](https://github.com/andrewheberle/geoip-spoa/commit/3287161de639fccf8a406b654d51f54ee88839fd))
+
 ## [0.5.4](https://github.com/andrewheberle/geoip-spoa/compare/v0.5.3...v0.5.4) (2026-11-02)
 
 
