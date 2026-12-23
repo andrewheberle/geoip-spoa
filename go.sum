@@ -42,6 +42,8 @@ github.com/negasus/haproxy-spoe-go v1.0.8 h1:KevndSyAUc4FW2zsTxBwsNrc23AkOPXqT3M
 github.com/negasus/haproxy-spoe-go v1.0.8/go.mod h1:ZrBizxtx2EeLN37Jkg9w9g32a1AFCJizA8vg46PaAp4=
 github.com/negasus/haproxy-spoe-go v1.0.9 h1:umQ1+trwR8Mpuph6RAxuR+z511O9283pvhd/qypgpaU=
 github.com/negasus/haproxy-spoe-go v1.0.9/go.mod h1:ZrBizxtx2EeLN37Jkg9w9g32a1AFCJizA8vg46PaAp4=
+github.com/negasus/haproxy-spoe-go v1.1.0 h1:1yNYs31Z3rrvJUPxjyxeZ43lPJ+aR7W98x3WE/qYI4o=
+github.com/negasus/haproxy-spoe-go v1.1.0/go.mod h1:ZrBizxtx2EeLN37Jkg9w9g32a1AFCJizA8vg46PaAp4=
 github.com/oklog/run v1.2.0 h1:O8x3yXwah4A73hJdlrwo/2X6J62gE5qTMusH0dvz60E=
 github.com/oklog/run v1.2.0/go.mod h1:mgDbKRSwPhJfesJ4PntqFUbKQRZ50NgmZTSPlFA0YFk=
 github.com/prometheus/client_golang v1.25.0 h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0=
